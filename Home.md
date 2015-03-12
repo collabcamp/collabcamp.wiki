@@ -1,4 +1,4 @@
-Welcome to the CollabCamp wiki!
+# Welcome to CollabCamp!
 
 * https://www.facebook.com/collabcamp
 * https://www.facebook.com/groups/collabcamp
